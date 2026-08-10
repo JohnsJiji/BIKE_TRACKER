@@ -45,7 +45,7 @@ void CloudAPIClient::update()
         //--------------------------------------------------
         String body;
         body.reserve(384);
-        body += F("{\"device_id\":\""); body += "9b1ae60049becd4597f0aa170754bdd2";//DEVICE_ID;
+        body += F("{\"device_id\":\""); body += DEVICE_ID;
         body += F("\",\"timestamp\":[\""); body += String(now);
         body += F("\"],\"lat\":[");       body += String(currentGPS.latitude, 6);
         body += F("],\"long\":[");       body += String(currentGPS.longitude, 6);
