@@ -13,13 +13,13 @@ Version : 1.2.0
 #define DEBUG_ENABLED         true
 
 // Stored Fallback Wi-Fi Station Profiles (Change to match your home setup)
-#define DEFAULT_WIFI_SSID     "Johns"
-#define DEFAULT_WIFI_PASS     "1234567890"
+#define DEFAULT_WIFI_SSID     "J"
+#define DEFAULT_WIFI_PASS     "1"
 
 // Local Asset Access Point Configuration Parameters (AP Mode)
-#define DEFAULT_AP_NAME       "BIKE_1"
-#define DEFAULT_AP_PASSWORD   "1234567890"
-#define DEFAULT_HOSTNAME      "bike_tracker" // Tied directly to the cloud device identity string
+#define DEFAULT_AP_NAME       "B_1"
+#define DEFAULT_AP_PASSWORD   "1"
+#define DEFAULT_HOSTNAME      "bike_tr" // Tied directly to the cloud device identity string
 #define WEB_PORT              80
 
 // System Event Logger Setup
@@ -33,8 +33,8 @@ Version : 1.2.0
 
 // CircuitDigest GeoLinker Production API Credentials
 const char CIRCUIT_DIGEST_ENDPOINT[] = "https://circuitdigest.cloud";
-const char CIRCUIT_DIGEST_API_KEY[]  = "cd_bik_090826_GAxAXi"; // Replace with your Bearer Authorization Token
-const char DEVICE_ID[]                 = "9b1ae60049becd4597f0aa170754bdd2";
+const char CIRCUIT_DIGEST_API_KEY[]  = "cd_**************"; // Replace with your Bearer Authorization Token
+const char DEVICE_ID[]                 = "9b*********************";
 
 // Cellular 4G LTE GPRS Operator APN Name Configuration
 const char CELLULAR_CARRIER_APN[]    = "jionet"; // Jio="jionet", Airtel="airtelgprs.com", Vi="www"
